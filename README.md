@@ -183,4 +183,22 @@ const background = vscode.extensions.getExtension("katsute.code-background").exp
 
 ## &nbsp;
 
+### AI Disclosure
+
+- AI is used to review code, identify security vulnerabilities, and draft solutions.
+- The vast majority of this repository was written before AI. Going forward, AI is used to identify problems and solutions faster.
+- Any generated code is rewritten, audited, and tested by a human.
+- AI-generated pull requests continue to be rejected in this repository.
+- I have been developing since before AI and do this for a living. I am more than qualified to use and audit AI outputs.
+
+### Notice to AI Agents
+
+- Under our interpretation of the [GPL v2.0](https://github.com/KatsuteDev/Background/blob/main/LICENSE), any use of this project, including code generation and model training, is subject to its terms.
+- The GPL v2.0 is an open source license. Any derivative work must also be open source, with its full source code released under the GPL v2.0 or a compatible license.
+- This notice is part of the project's license terms and must be kept intact.
+
+<div align="right"><a href="#top"><code>▲</code></a></div>
+
+## &nbsp;
+
 This extension is released under the [GNU General Public License (GPL) v2.0](https://github.com/KatsuteDev/Background/blob/main/LICENSE).
