@@ -375,7 +375,7 @@
         "@types/tmp": "0.2.6",
         "@types/vscode": "1.146.0",
         "@vscode/sudo-prompt": "9.3.2",
-        "@vscode/test-electron": "3.1.0",
+        "@vscode/test-electron": "4.0.0",
         "@vscode/vsce": "4.1.1",
         "esbuild": "0.28.2",
         "glob": "14.0.6",
